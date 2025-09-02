@@ -1,0 +1,18 @@
+{
+  "numero_conta": "54566382",
+  "tipo": "Corrente",
+  "titular": "João Silva",
+  "saldo": 1000000.0,
+  "limite_credito": 1000.0,
+  "saldo_credito": 0.0,
+  "historico": [
+    {
+      "tipo": "Depósito",
+      "valor": 1000000.0,
+      "descricao": "Depósito",
+      "data": "01/09/2025 21:26:48",
+      "saldo_apos": 1000000.0,
+      "saldo_credito_apos": 0.0
+    }
+  ]
+}
